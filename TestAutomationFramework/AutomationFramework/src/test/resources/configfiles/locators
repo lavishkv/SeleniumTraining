@@ -1,0 +1,5 @@
+signin_link_xpath=//a[@class='login']
+username_xpath=//input[@id='login_id']
+nextbtn_xpath=//button[@id='nextbtn']
+password_xpath=//input[@id='password']
+signin_btn_xpath=//button[@id='nextbtn']

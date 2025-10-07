@@ -1,0 +1,37 @@
+package common;
+
+import java.io.IOException;
+
+import org.testng.ITestListener;
+import org.testng.ITestResult;
+import org.testng.Reporter;
+
+import utilities.CaptureScreenshot;
+
+public class ListenersDemo extends CaptureScreenshot implements ITestListener{
+	 
+	    public void onTestStart(ITestResult result) {
+	    	Reporter.log("Test started: "+result.getName());
+	        System.out.println("Test started: " + result.getName());
+	    }
+
+	    public void onTestSuccess(ITestResult result) {
+	    	Reporter.log("Test started: "+result.getStatus());
+	        System.out.println("Test passed: " + result.getName());
+	    }
+
+	    public void onTestFailure(ITestResult result) {
+	        System.out.println("Test failed: " + result.getName());
+	        try {
+				getScreenshot();
+			} catch (IOException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+	    }
+
+	    public void onTestSkipped(ITestResult result) {
+	        System.out.println("Test skipped: " + result.getName());
+	    }
+	
+}

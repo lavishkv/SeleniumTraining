@@ -1,0 +1,9 @@
+package common;
+
+import org.testng.internal.annotations.IAnnotationTransformer;
+
+public class RetryListener implements IAnnotationTransformer{
+	public static transform​(ITestAnnotation annotation, java.lang.Class testClass, java.lang.reflect.Constructor testConstructor, java.lang.reflect.Method testMethod) {
+		
+	}
+}
